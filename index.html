@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Image Gallery</title>
+</head>
+<body>
+    <h1>Image Gallery</h1>
+    <div class="gallery">
+        <img src="img1.jpg" alt="Image 1" onclick="openImage(this)">
+        <img src="img2.jpg" alt="Image 2" onclick="openImage(this)">
+        <img src="img3.jpg" alt="Image 3" onclick="openImage(this)">
+        <img src="img4.jpg" alt="Image 4" onclick="openImage(this)">
+    </div>
+     <div id="popup" class="popup" onclick="closeImage()">
+        <img id="popupImg" src="" alt="Large Image">
+    </div>
+    <script>
+        function openImage(img) {
+            document.getElementById('popup').style.display = 'flex';
+            document.getElementById('popupImg').src = img.src;
+        }
+
+        function closeImage() {
+            document.getElementById('popup').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
